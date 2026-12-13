@@ -1,16 +1,36 @@
-## Hi there 👋
+# João Victor Dias Sodré
 
-<!--
-**jvd-sodre/jvd-sodre** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Graduando em Engenharia Aeroespacial — **UFMG** (2025/2 – previsão 2031)
+🚀 Aerodinâmica e Estruturas — **Fênix – Estudos Astronáuticos (UFMG)**
+📍 Ribeirão das Neves, MG — Brasil
 
-Here are some ideas to get you started:
+Estudante de Engenharia Aeroespacial com experiência prática em aerodinâmica, estruturas e simulação de voo, em projetos de foguetes de competição e no redesenho conceitual de uma aeronave STOL. Busco oportunidades de **iniciação científica** e desenvolvimento técnico em engenharia aeroespacial.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos
+
+**Foguetes Harpia (1 km) e Tucano II (3 km) — Latin American Space Challenge (LASC), 2026**
+- Projeto aerodinâmico e estrutural de dois foguetes de alta potência, na Fênix – Estudos Astronáuticos (UFMG)
+- Integração do freio aerodinâmico (airbrake) ao foguete de 1 km, para controle do apogeu
+- Simulações de voo, estabilidade e trajetória no OpenRocket, com contato inicial com RocketPy e RASAero
+- Apoio à seleção de materiais estruturais
+
+**Redesenho de Aeronave Leve — STOL Anfíbia, 2026**
+- Líder técnico de uma equipe de 10 estudantes, no redesenho de uma aeronave leve derivada do FCA-1 Guará, para operação STOL e anfíbia
+- Integração entre aerodinâmica, desempenho, propulsão, massas, estabilidade e flutuadores
+
+## Ferramentas
+
+- **Simulação:** OpenRocket · RocketPy · RASAero
+- **CAD:** Fusion 360 · AutoCAD
+- **Programação:** Python
+- **Escritório:** Word · Excel · PowerPoint
+
+## Idiomas
+
+- 🇧🇷 Português — nativo
+- 🇬🇧 Inglês — fluente (Certificado B2, UFMG, 2025)
+- 🇫🇷 Francês — A1, em curso no CENEX/UFMG
+
+## Contato
+
+📧 drediasjoao@gmail.com
