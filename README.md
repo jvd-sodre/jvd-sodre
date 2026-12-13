@@ -1,6 +1,6 @@
 # João Victor Dias Sodré
 
-🎓 Graduando em Engenharia Aeroespacial — **UFMG** (2025/2 – previsão 2031)
+🎓 Graduando em Engenharia Aeroespacial — **UFMG** (previsão dez/2030)
 🚀 Aerodinâmica e Estruturas — **Fênix – Estudos Astronáuticos (UFMG)**
 📍 Ribeirão das Neves, MG — Brasil
 
@@ -10,8 +10,8 @@ Estudante de Engenharia Aeroespacial com experiência prática em aerodinâmica,
 
 **Foguetes Harpia (1 km) e Tucano II (3 km) — Latin American Space Challenge (LASC), 2026**
 - Projeto aerodinâmico e estrutural de dois foguetes de alta potência, na Fênix – Estudos Astronáuticos (UFMG)
-- Integração do freio aerodinâmico (airbrake) ao foguete de 1 km, para controle do apogeu
-- Simulações de voo, estabilidade e trajetória no OpenRocket, com contato inicial com RocketPy e RASAero
+- Ajuda na integração do freio aerodinâmico (airbrake) ao foguete de 1 km, para controle do apogeu
+- Simulações de voo, estabilidade e trajetória principalmente no OpenRocket, com noções básicas de RASAero
 - Apoio à seleção de materiais estruturais
 
 **Redesenho de Aeronave Leve — STOL Anfíbia, 2026**
@@ -20,9 +20,9 @@ Estudante de Engenharia Aeroespacial com experiência prática em aerodinâmica,
 
 ## Ferramentas
 
-- **Simulação:** OpenRocket · RocketPy · RASAero
+- **Simulação:** OpenRocket (principal) · RASAero (básico)
 - **CAD:** Fusion 360 · AutoCAD
-- **Programação:** Python
+- **Programação:** Python (iniciante)
 - **Escritório:** Word · Excel · PowerPoint
 
 ## Idiomas
