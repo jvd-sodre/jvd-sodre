@@ -8,22 +8,16 @@ Estudante de Engenharia Aeroespacial com experiência prática em aerodinâmica,
 
 ## Projetos
 
-**Foguetes Harpia (1 km) e Tucano II (3 km) — Latin American Space Challenge (LASC), 2026**
-- Projeto aerodinâmico e estrutural de dois foguetes de alta potência, na Fênix – Estudos Astronáuticos (UFMG)
-- Ajuda na integração do freio aerodinâmico (airbrake) ao foguete de 1 km, para controle do apogeu
-- Simulações de voo, estabilidade e trajetória principalmente no OpenRocket, com noções básicas de RASAero
-- Apoio à seleção de materiais estruturais
+- **Foguetes Harpia (1 km) e Tucano II (3 km) — LASC, 2026 (Fênix/UFMG):** projeto aerodinâmico e estrutural, integração do airbrake, simulações de voo e estabilidade no OpenRocket (noções de RASAero) e apoio à seleção de materiais.
+- **Redesenho de aeronave leve STOL anfíbia, 2026:** liderança técnica de equipe de 10 estudantes no redesenho derivado do FCA-1 Guará, integrando aerodinâmica, desempenho, propulsão, massas, estabilidade e flutuadores.
+- **[Estudos de Python — férias 2026/27](https://github.com/jvd-sodre/python-estudos-ferias-2026-27-ufmg):** exercícios e registro de evolução em Python e Git/GitHub.
 
-**Redesenho de Aeronave Leve — STOL Anfíbia, 2026**
-- Líder técnico de uma equipe de 10 estudantes, no redesenho de uma aeronave leve derivada do FCA-1 Guará, para operação STOL e anfíbia
-- Integração entre aerodinâmica, desempenho, propulsão, massas, estabilidade e flutuadores
+## Ferramentas e conhecimentos
 
-## Ferramentas
-
-- **Simulação:** OpenRocket (principal) · RASAero (básico)
+- **Programação:** Python (iniciante) · Git/GitHub
+- **Simulação:** OpenRocket (principal) · RASAero (básico) · princípios básicos de CFD
 - **CAD:** Fusion 360 · AutoCAD
-- **Programação:** Python (iniciante)
-- **Escritório:** Word · Excel · PowerPoint
+- **Office:** Word · Excel · PowerPoint
 
 ## Idiomas
 
