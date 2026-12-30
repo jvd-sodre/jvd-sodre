@@ -1,10 +1,10 @@
 # João Victor Dias Sodré
 
-🎓 Graduando em Engenharia Aeroespacial — **UFMG** (previsão dez/2030)
-🚀 Aerodinâmica, Estruturas e Comercial — **Fênix – Estudos Astronáuticos (UFMG)**
+🎓 Graduando em Engenharia Aeroespacial — **UFMG**
+🚀 Aeroestruturas e Comercial — **Fênix – Estudos Astronáuticos (UFMG)**
 📍 Ribeirão das Neves, MG — Brasil
 
-Estudante de Engenharia Aeroespacial com experiência prática em aerodinâmica e estruturas em projetos de foguetes de competição e no redesenho conceitual de uma aeronave STOL, e com princípios básicos de CFD. Busco oportunidades de **iniciação científica** e desenvolvimento técnico em engenharia aeroespacial.
+Estudante de Engenharia Aeroespacial com experiência prática em aerodinâmica e estruturas em projetos de foguetes de competição e no redesenho conceitual de aeronaves, e com princípios básicos de CFD. Busco oportunidades e desenvolvimento técnico em engenharia.
 
 ## Projetos
 
@@ -15,7 +15,7 @@ Estudante de Engenharia Aeroespacial com experiência prática em aerodinâmica 
 
 ## Ferramentas e conhecimentos
 
-- **Programação:** Python (iniciante) · Git/GitHub (iniciante)
+- **Programação:** Python (iniciante) · Git/GitHub
 - **Simulação:** OpenRocket (principal) · RASAero (básico) · princípios básicos de CFD
 - **CAD:** Fusion 360 (básico) · AutoCAD (básico)
 - **Office:** Word · Excel · PowerPoint
