@@ -6,7 +6,7 @@
 
 📍 Ribeirão das Neves, MG — Brasil
 
-Estudante de Engenharia Aeroespacial com experiência prática em aerodinâmica e estruturas em projetos de foguetes de competição e no redesenho conceitual de aeronaves, e com princípios básicos de CFD. Busco oportunidades e desenvolvimento técnico em engenharia.
+Estudante de Engenharia Aeroespacial com experiência prática em aerodinâmica e estruturas em projetos de foguetes de competição e no redesenho conceitual de aeronaves, e com princípios básicos de CFD. Busco oportunidades e desenvolvimento técnico.
 
 
 ## Projetos
